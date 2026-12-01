@@ -1,8 +1,8 @@
 {
  "date": "2026-12-01",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-01T16:50:00.000Z",
- "forecastCreatedUtc": "2026-12-01 14:17:35",
+ "generatedAt": "2026-12-01T17:36:28.837Z",
+ "forecastCreatedUtc": "2026-12-01 17:17:36",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -39,7 +39,7 @@
    "ws": 1.7,
    "wg": 6.4,
    "wd": 185,
-   "cond": null
+   "cond": "partly-cloudy"
   },
   {
    "t": "01:00",
@@ -52,7 +52,7 @@
    "ws": 1.8,
    "wg": 4.4,
    "wd": 179,
-   "cond": null
+   "cond": "clear"
   },
   {
    "t": "02:00",
@@ -65,7 +65,7 @@
    "ws": 2.6,
    "wg": 4.6,
    "wd": 175,
-   "cond": null
+   "cond": "cloudy"
   },
   {
    "t": "03:00",
@@ -78,7 +78,7 @@
    "ws": 2.6,
    "wg": 5.5,
    "wd": 189,
-   "cond": null
+   "cond": "clear"
   },
   {
    "t": "04:00",
@@ -91,7 +91,7 @@
    "ws": 2.5,
    "wg": 5.4,
    "wd": 184,
-   "cond": null
+   "cond": "clear"
   },
   {
    "t": "05:00",
@@ -104,7 +104,7 @@
    "ws": 1.5,
    "wg": 4.8,
    "wd": 193,
-   "cond": null
+   "cond": "clear"
   },
   {
    "t": "06:00",
@@ -117,7 +117,7 @@
    "ws": 1.6,
    "wg": 4.4,
    "wd": 191,
-   "cond": null
+   "cond": "cloudy-with-sunny-intervals"
   },
   {
    "t": "07:00",
@@ -130,7 +130,7 @@
    "ws": 1.9,
    "wg": 4.5,
    "wd": 183,
-   "cond": null
+   "cond": "cloudy"
   },
   {
    "t": "08:00",
@@ -143,7 +143,7 @@
    "ws": 3.3,
    "wg": 5.2,
    "wd": 177,
-   "cond": null
+   "cond": "cloudy"
   },
   {
    "t": "09:00",
@@ -156,7 +156,7 @@
    "ws": 2.4,
    "wg": 5.5,
    "wd": 176,
-   "cond": null
+   "cond": "variable-cloudiness"
   },
   {
    "t": "10:00",
@@ -169,7 +169,7 @@
    "ws": 2.3,
    "wg": 5.6,
    "wd": 181,
-   "cond": null
+   "cond": "partly-cloudy"
   },
   {
    "t": "11:00",
@@ -182,7 +182,7 @@
    "ws": 2.1,
    "wg": 5.5,
    "wd": 192,
-   "cond": null
+   "cond": "cloudy-with-sunny-intervals"
   },
   {
    "t": "12:00",
@@ -195,7 +195,7 @@
    "ws": 2.4,
    "wg": 4.7,
    "wd": 187,
-   "cond": null
+   "cond": "cloudy-with-sunny-intervals"
   },
   {
    "t": "13:00",
@@ -208,7 +208,7 @@
    "ws": 2.1,
    "wg": 4.2,
    "wd": 193,
-   "cond": null
+   "cond": "clear"
   },
   {
    "t": "14:00",
@@ -221,7 +221,7 @@
    "ws": 1.9,
    "wg": 4.8,
    "wd": 217,
-   "cond": null
+   "cond": "cloudy-with-sunny-intervals"
   },
   {
    "t": "15:00",
@@ -234,7 +234,7 @@
    "ws": 2.9,
    "wg": 6.9,
    "wd": 232,
-   "cond": null
+   "cond": "cloudy-with-sunny-intervals"
   },
   {
    "t": "16:00",
@@ -247,7 +247,7 @@
    "ws": 1.8,
    "wg": 6.9,
    "wd": 201,
-   "cond": null
+   "cond": "cloudy"
   },
   {
    "t": "17:00",
@@ -260,7 +260,7 @@
    "ws": 2.4,
    "wg": 4.5,
    "wd": 183,
-   "cond": null
+   "cond": "cloudy"
   },
   {
    "t": "18:00",
@@ -273,71 +273,71 @@
    "ws": 2.5,
    "wg": 5.4,
    "wd": 203,
-   "cond": null
+   "cond": "cloudy"
   },
   {
    "t": "19:00",
    "utc": "2026-12-01 17:00:00",
-   "src": "f",
-   "temp": -5.8,
+   "src": "m",
+   "temp": -3.4,
    "precip": 0,
-   "feels": -10.5,
+   "feels": -5.5,
    "cloud": 100,
-   "ws": 3,
-   "wg": 5,
-   "wd": 233,
+   "ws": 2.2,
+   "wg": 6,
+   "wd": 219,
    "cond": "cloudy"
   },
   {
    "t": "20:00",
    "utc": "2026-12-01 18:00:00",
    "src": "f",
-   "temp": -5.6,
+   "temp": -5.4,
    "precip": 0,
-   "feels": -10.2,
+   "feels": -10,
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 234,
+   "wd": 230,
    "cond": "cloudy"
   },
   {
    "t": "21:00",
    "utc": "2026-12-01 19:00:00",
    "src": "f",
-   "temp": -5.1,
+   "temp": -5,
    "precip": 0,
-   "feels": -9.6,
+   "feels": -9.5,
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 238,
+   "wd": 240,
    "cond": "cloudy"
   },
   {
    "t": "22:00",
    "utc": "2026-12-01 20:00:00",
    "src": "f",
-   "temp": -4.8,
+   "temp": -4.7,
    "precip": 0,
-   "feels": -9.3,
+   "feels": -9.2,
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 236,
+   "wd": 239,
    "cond": "cloudy"
   },
   {
    "t": "23:00",
    "utc": "2026-12-01 21:00:00",
    "src": "f",
-   "temp": -4.4,
+   "temp": -4.3,
    "precip": 0,
-   "feels": -8.8,
+   "feels": -8.7,
    "cloud": 99,
    "ws": 3,
    "wg": 6,
-   "wd": 235,
+   "wd": 239,
    "cond": "cloudy"
   }
  ]
