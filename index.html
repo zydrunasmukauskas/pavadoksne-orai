@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pavadokšnės orai</title>
+<meta name="description" content="Pavadokšnės (Molėtų r.) orai: temperatūra, jutiminė temperatūra, krituliai, debesuotumas ir vėjas kas valandą. Duomenys: LHMT, api.meteo.lt.">
+<meta name="theme-color" content="#d5e8f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16283a" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Orai">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pwa.css">
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div class="appbar">
+    <label class="dpick">Diena
+      <select id="day" aria-label="Pasirinkite dieną"></select>
+    </label>
+    <button id="refresh" type="button" class="btn">Atnaujinti</button>
+    <button id="install" type="button" class="btn primary" hidden>Įdiegti programą</button>
+  </div>
+  <p id="status" class="status" role="status"></p>
+  <h1 id="title">Pavadokšnės orai</h1>
+  <p id="lead" class="lead">Kraunami duomenys…</p>
+  <div class="kpis" id="kpis"></div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <div class="zbar">
+    <h2>Temperatūra per parą</h2>
+    <div class="ztools" role="group" aria-label="Grafikų mastelis">
+      <span id="zinfo" class="tag">Visa para</span>
+      <button id="zout" type="button" aria-label="Atitolinti">−</button>
+      <button id="zin" type="button" aria-label="Priartinti">+</button>
+      <button id="zreset" type="button">Visa para</button>
+    </div>
+  </div>
+  <p class="tag hint">Pelės ratuku priartinkite ar atitolinkite, tempkite grafiką į šonus, dvigubai spustelėkite – grįšite į visą parą. Priartinus temperatūros laiko ašis rodoma kas 15 minučių (matavimai yra kas valandą, tarpinės reikšmės – linija tarp jų). Visi grafikai juda kartu.</p>
+  <div class="legend">
+    <span><i style="background:var(--red)"></i>Oro temperatūra</span>
+    <span><i style="background:var(--blue)"></i>Jutiminė temperatūra</span>
+    <span><i class="sw"></i>Prognozė</span>
+  </div>
+  <div class="fig"><svg id="chart" role="img" aria-label="Oro ir jutiminės temperatūros kreivės per parą"></svg></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Debesuotumas ir krituliai</h2>
+  <div class="legend">
+    <span><i class="sw" style="background:var(--cloud);border-color:var(--cloud)"></i>Debesuotumas, %</span>
+    <span><i style="background:var(--blue);height:8px"></i>Krituliai, mm</span>
+    <span><i class="sw"></i>Prognozė</span>
+  </div>
+  <div class="fig sm"><svg id="clouds" role="img" aria-label="Debesuotumas procentais ir kritulių kiekis kas valandą"></svg></div>
+  <p class="tag" id="plead" style="margin:10px 0 0"></p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Vėjas</h2>
+  <p class="wlead" id="wlead"></p>
+  <div class="wgrid">
+    <div>
+      <div class="legend">
+        <span><i style="background:var(--teal)"></i>Vidutinis greitis, m/s</span>
+        <span><i style="height:2px;border-top:2px dashed var(--teal);background:none"></i>Gūsiai, m/s</span>
+        <span><svg width="14" height="14" viewBox="-7 -7 14 14" style="vertical-align:middle;margin-right:6px"><path d="M0 -6 L4 4 L0 2 L-4 4 Z" fill="var(--ink)"/></svg>Kur pučia vėjas</span>
+        <span><i class="sw"></i>Prognozė</span>
+      </div>
+      <div class="fig sm"><svg id="wind" role="img" aria-label="Vėjo greitis, gūsiai ir kryptis kas valandą"></svg></div>
+    </div>
+    <figure class="rose">
+      <svg id="rose" viewBox="-120 -120 240 240" role="img" aria-label="Vėjo rožė: kiek valandų pūtė iš kiekvienos krypties"></svg>
+      <figcaption class="tag">Vėjo rožė: kiek valandų per parą vėjas pūtė <b>iš</b> kiekvienos krypties.</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid">
+  <div>
+    <h2>Valandiniai duomenys</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Laikas</th><th>Temp., °C</th><th>Jutiminė, °C</th><th>Krituliai, mm</th><th>Debesuotumas, %</th><th>Vėjas, m/s</th><th>Gūsiai, m/s</th><th>Kryptis</th><th>Šaltinis</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </div>
+  <div class="note">
+    <h2>Iš kur duomenys</h2>
+    <p id="srcT"></p>
+    <p id="srcX"></p>
+    <p id="srcF"></p>
+    <p id="srcP"></p>
+    <p>Šaltinis: LHMT, <a href="https://api.meteo.lt">api.meteo.lt</a> (CC BY-SA 4.0). Duomenys renkami automatiškai kas valandą.</p>
+    <p id="srcU"></p>
+  </div>
+</div></section>
+
+<script src="app.js" defer></script>
+</body>
+</html>

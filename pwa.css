@@ -1,0 +1,15 @@
+/* Papildomi PWA stiliai: programos juosta, būsena, saugios zonos */
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+.top{padding-top:max(clamp(28px,4vw,64px),calc(env(safe-area-inset-top) + 16px))}
+.appbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.dpick{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--mute);font-size:14px;margin-right:auto}
+.dpick select,.btn{font:600 16px/1 Figtree,system-ui,sans-serif;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px}
+.dpick select{padding-right:8px;cursor:pointer}
+.btn{cursor:pointer}
+.btn:hover{border-color:var(--blue)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:var(--card)}
+.btn:focus-visible,.dpick select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn[disabled]{opacity:.6;cursor:progress}
+.status{margin:0 0 10px;font-size:14px;color:var(--mute);min-height:1.4em}
+.status.warn{color:var(--red);font-weight:600}
+td.na{color:var(--mute)}
