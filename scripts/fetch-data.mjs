@@ -85,7 +85,7 @@ function buildDay(ymd, tObs, xObs, fcMap, fcMeta, nowMs) {
         ws: num(x?.windSpeed ?? t.windSpeed), wg: num(x?.windGust ?? t.windGust), wd: num(x?.windDirection ?? t.windDirection),
         cond: x?.conditionCode ?? t.conditionCode ?? null,
       };
-    } else if (f && ms >= nowMs - 3600e3) {
+    } else if (f && ms >= nowMs - 2 * 3600e3) {
       h = {
         t: localHM(ms), utc: k, src: 'f',
         temp: num(f.airTemperature), precip: num(f.totalPrecipitation), feels: num(f.feelsLikeTemperature),
@@ -111,7 +111,7 @@ function buildDay(ymd, tObs, xObs, fcMap, fcMeta, nowMs) {
 async function main() {
   const nowMs = process.env.NOW ? Date.parse(process.env.NOW) : Date.now();
   const today = process.env.DATE || localDate(nowMs);
-  const days = [addDays(today, -1), today];
+  const days = [addDays(today, -1), today, addDays(today, 1)];
 
   const utcDates = new Set();
   for (const d of days) {
@@ -131,13 +131,15 @@ async function main() {
     const day = buildDay(d, tObs, xObs, fcMap, fc?.forecastCreationTimeUtc ?? null, nowMs);
     // Vakarykštės dienos neperrašome tuščia, jei API laikinai negrąžino duomenų
     if (d !== today && !day.hours.some(h => h.src)) continue;
+    // Rytojaus dieną išsaugome tik jei prognozė apima bent pusę paros
+    if (d > today && day.hours.filter(h => h.src === 'f').length < 12) continue;
     await writeFile(path.join(DATA_DIR, `${d}.json`), JSON.stringify(day, null, 1));
     if (d === today) await writeFile(path.join(DATA_DIR, 'latest.json'), JSON.stringify(day, null, 1));
   }
 
   const idxFile = path.join(DATA_DIR, 'index.json');
   let dates = existsSync(idxFile) ? JSON.parse(await readFile(idxFile, 'utf8')).dates || [] : [];
-  dates = [...new Set([...dates, ...days.filter(d => existsSync(path.join(DATA_DIR, `${d}.json`)))])].sort().reverse().slice(0, KEEP_DAYS);
+  dates = [...new Set([...dates, ...days.filter(d => existsSync(path.join(DATA_DIR, `${d}.json`)))])].filter(d => d <= addDays(today, 1)).sort().reverse().slice(0, KEEP_DAYS + 1);
   await writeFile(idxFile, JSON.stringify({ latest: today, dates }, null, 1));
 
   const t = JSON.parse(await readFile(path.join(DATA_DIR, 'latest.json'), 'utf8'));
