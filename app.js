@@ -145,12 +145,13 @@
     const tmax = ext.tmax >= 0 ? data[ext.tmax].temp : null;
     const word = !ok(tmax) ? 'orai' : tmax < 0 ? 'šalta' : tmax < 10 ? 'vėsu' : tmax < 22 ? 'šilta' : 'karšta';
     const today = window.__idx && day.date === window.__idx.latest;
-    $('title').textContent = ok(tmax) ? `Pavadokšnėje ${word} ir ${psum > 0 ? 'su krituliais' : 'sausa'}` : 'Pavadokšnės orai';
+    const future = !m.length && fc.length && window.__idx && day.date > window.__idx.latest;
+    $('title').textContent = !ok(tmax) ? 'Pavadokšnės orai' : future ? `Rytoj Pavadokšnėje bus ${word}${psum > 0 ? ', galimi nedideli krituliai' : ' ir sausa'}`.replace('nedideli', psum >= 5 ? 'gausūs' : 'nedideli') : `Pavadokšnėje ${word} ir ${psum > 0 ? 'su krituliais' : 'sausa'}`;
     const parts = [`${ltDate(day.date)}, Lietuvos laiku.`];
     if (m.length && fc.length) parts.push(`${m[0].t}–${m[m.length - 1].t} matavimai, ${fc[0].t}–${fc[fc.length - 1].t} prognozė.`);
     else if (m.length) parts.push('Visi duomenys – matavimai.');
     else if (fc.length) parts.push('Visi duomenys – prognozė.');
-    parts.push(psum > 0 ? `Kritulių per parą ${f1(psum)} mm.` : 'Kritulių nefiksuota' + (fc.length ? ' ir nenumatoma.' : '.'));
+    parts.push(psum > 0 ? (future ? `Numatoma kritulių ${f1(psum)} mm.` : `Kritulių per parą ${f1(psum)} mm.`) : 'Kritulių nefiksuota' + (fc.length ? ' ir nenumatoma.' : '.'));
     $('lead').textContent = parts.join(' ');
     const k = (cls, val, lab) => `<div class="kpi ${cls}"><b>${val}</b><span>${esc(lab)}</span></div>`;
     $('kpis').innerHTML =
@@ -163,7 +164,16 @@
 
     const rose = drawRose();
     const ws = m.map(d => d.ws).filter(ok), wg = m.filter(d => ok(d.wg));
-    if (rose.mx) {
+    if (rose.mx && !m.length) {
+      const fws = fc.map(d => d.ws).filter(ok), fwg = fc.map(d => d.wg).filter(ok), avg = fws.reduce((a, b) => a + b, 0) / (fws.length || 1);
+      const strength = avg < 3.5 ? 'silpnas' : avg < 8 ? 'vidutinio stiprumo' : 'stiprus';
+      const md = arr => { const sx = arr.reduce((a, d) => a + Math.sin(d.wd * Math.PI / 180), 0), cx = arr.reduce((a, d) => a + Math.cos(d.wd * Math.PI / 180), 0); return DIRS[sec((Math.atan2(sx, cx) * 180 / Math.PI + 360) % 360)]; };
+      const wd = fc.filter(d => ok(d.wd)), h1 = md(wd.slice(0, wd.length >> 1)), h2 = md(wd.slice(wd.length >> 1));
+      const rng = fws.length ? (Math.min(...fws) === Math.max(...fws) ? f1(fws[0]) : `${f1(Math.min(...fws))}–${f1(Math.max(...fws))}`).replace(/,0/g, '') : '';
+      $('wlead').textContent = `Prognozuojamas ${strength} vėjas, dažniausiai ${DIRL[DIRS[rose.top]]} (${DIRS[rose.top]}) – ${rose.mx} val. iš ${wd.length}. ` +
+        (h1 !== h2 ? `Pirmoje paros pusėje pūs iš ${DIRL[h1]} (${h1}), antroje – iš ${DIRL[h2]} (${h2}). ` : '') +
+        `Greitis ${rng} m/s${fwg.length ? `, gūsiai iki ${f1(Math.max(...fwg)).replace(',0', '')} m/s` : ''}.`;
+    } else if (rose.mx) {
       const gm = wg.length ? Math.max(...wg.map(d => d.wg)) : null, gh = wg.filter(d => d.wg === gm).map(d => d.t).join(' ir ');
       const avg = ws.length ? ws.reduce((a, b) => a + b, 0) / ws.length : null;
       const strength = ok(avg) ? (avg < 3.5 ? 'silpnas' : avg < 8 ? 'vidutinio stiprumo' : 'stiprus') : '';
@@ -225,7 +235,7 @@
       try { window.__idx = await getJSON('data/index.json'); } catch { window.__idx = window.__idx || null; }
       const sel = $('day'), dates = window.__idx?.dates || [];
       const want = date || sel.value || window.__idx?.latest;
-      sel.innerHTML = dates.map(d => `<option value="${esc(d)}">${esc(d === window.__idx.latest ? `Šiandien (${d})` : d)}</option>`).join('') || '<option value="">Šiandien</option>';
+      sel.innerHTML = dates.map(d => `<option value="${esc(d)}">${esc(d === window.__idx.latest ? `Šiandien (${d})` : d > window.__idx.latest ? `Rytoj (${d}) – prognozė` : d)}</option>`).join('') || '<option value="">Šiandien</option>';
       day = await getJSON(want && want !== window.__idx?.latest ? `data/${encodeURIComponent(want)}.json` : 'data/latest.json');
       sel.value = day.date;
       data = day.hours || []; N = data.length; FULL = { a: -0.5, b: N - 0.5 }; fs = data.findIndex(d => d.src === 'f');
