@@ -1,6 +1,6 @@
 // Service worker: programos failai saugomi talpykloje (veikia be interneto),
 // duomenys (data/*.json) – visada pirmiausia iš tinklo, be interneto – paskutiniai išsaugoti.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = `shell-${VERSION}`, DATA = 'data';
 const FILES = ['./', 'index.html', 'style.css', 'pwa.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
