@@ -1,8 +1,8 @@
 {
  "date": "2026-12-05",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-03T23:01:14.209Z",
- "forecastCreatedUtc": "2026-12-03 20:17:38",
+ "generatedAt": "2026-12-03T23:31:00.815Z",
+ "forecastCreatedUtc": "2026-12-03 23:17:33",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -32,44 +32,31 @@
    "t": "00:00",
    "utc": "2026-12-04 22:00:00",
    "src": "f",
-   "temp": 1.2,
+   "temp": 1.1,
    "precip": 0,
-   "feels": -1.1,
+   "feels": -1.2,
    "cloud": 100,
    "ws": 2,
    "wg": 5,
-   "wd": 356,
+   "wd": 1,
    "cond": "cloudy"
   },
   {
    "t": "01:00",
    "utc": "2026-12-04 23:00:00",
    "src": "f",
-   "temp": 1,
+   "temp": 0.8,
    "precip": 0,
-   "feels": -1.3,
+   "feels": -1.5,
    "cloud": 100,
    "ws": 2,
    "wg": 5,
-   "wd": 5,
-   "cond": "fog"
+   "wd": 9,
+   "cond": "cloudy"
   },
   {
    "t": "02:00",
    "utc": "2026-12-05 00:00:00",
-   "src": "f",
-   "temp": 0.7,
-   "precip": 0,
-   "feels": -1.7,
-   "cloud": 100,
-   "ws": 2,
-   "wg": 4,
-   "wd": 18,
-   "cond": "cloudy"
-  },
-  {
-   "t": "03:00",
-   "utc": "2026-12-05 01:00:00",
    "src": "f",
    "temp": 0.6,
    "precip": 0,
@@ -77,7 +64,20 @@
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 7,
+   "wd": 231,
+   "cond": "cloudy"
+  },
+  {
+   "t": "03:00",
+   "utc": "2026-12-05 01:00:00",
+   "src": "f",
+   "temp": 0.5,
+   "precip": 0,
+   "feels": 0.5,
+   "cloud": 100,
+   "ws": 1,
+   "wg": 3,
+   "wd": 351,
    "cond": "cloudy"
   },
   {
@@ -90,7 +90,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 3,
-   "wd": 200,
+   "wd": 34,
    "cond": "cloudy"
   },
   {
@@ -103,7 +103,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 3,
-   "wd": 37,
+   "wd": 52,
    "cond": "cloudy"
   },
   {
@@ -116,20 +116,20 @@
    "cloud": 100,
    "ws": 1,
    "wg": 2,
-   "wd": 33,
+   "wd": 37,
    "cond": "cloudy"
   },
   {
    "t": "07:00",
    "utc": "2026-12-05 05:00:00",
    "src": "f",
-   "temp": 0.4,
+   "temp": 0.3,
    "precip": 0,
-   "feels": 0.4,
+   "feels": 0.3,
    "cloud": 100,
-   "ws": 1,
+   "ws": 0,
    "wg": 1,
-   "wd": 82,
+   "wd": 50,
    "cond": "cloudy"
   },
   {
@@ -142,7 +142,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 1,
-   "wd": 103,
+   "wd": 110,
    "cond": "cloudy"
   },
   {
@@ -154,8 +154,8 @@
    "feels": 0.3,
    "cloud": 100,
    "ws": 1,
-   "wg": 1,
-   "wd": 153,
+   "wg": 2,
+   "wd": 145,
    "cond": "cloudy"
   },
   {
@@ -168,7 +168,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 1,
-   "wd": 204,
+   "wd": 187,
    "cond": "cloudy"
   },
   {
@@ -181,7 +181,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 2,
-   "wd": 192,
+   "wd": 191,
    "cond": "cloudy"
   },
   {
@@ -194,7 +194,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 2,
-   "wd": 192,
+   "wd": 188,
    "cond": "cloudy"
   },
   {
@@ -207,7 +207,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 2,
-   "wd": 190,
+   "wd": 187,
    "cond": "cloudy"
   },
   {
@@ -220,7 +220,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 3,
-   "wd": 187,
+   "wd": 189,
    "cond": "cloudy"
   },
   {
@@ -233,7 +233,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 3,
-   "wd": 186,
+   "wd": 189,
    "cond": "cloudy"
   },
   {
@@ -246,7 +246,7 @@
    "cloud": 100,
    "ws": 1,
    "wg": 3,
-   "wd": 193,
+   "wd": 195,
    "cond": "cloudy"
   },
   {
@@ -285,7 +285,7 @@
    "cloud": 100,
    "ws": 2,
    "wg": 3,
-   "wd": 204,
+   "wd": 202,
    "cond": "cloudy"
   },
   {
@@ -298,7 +298,7 @@
    "cloud": 100,
    "ws": 2,
    "wg": 3,
-   "wd": 201,
+   "wd": 199,
    "cond": "cloudy"
   },
   {
@@ -310,8 +310,8 @@
    "feels": -2.4,
    "cloud": 100,
    "ws": 2,
-   "wg": 4,
-   "wd": 202,
+   "wg": 3,
+   "wd": 200,
    "cond": "cloudy"
   },
   {
@@ -324,7 +324,7 @@
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 214,
+   "wd": 212,
    "cond": "cloudy"
   },
   {
@@ -337,7 +337,7 @@
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 218,
+   "wd": 217,
    "cond": "fog"
   }
  ]
