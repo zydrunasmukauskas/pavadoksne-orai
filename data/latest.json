@@ -1,8 +1,8 @@
 {
  "date": "2026-12-03",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-03T14:01:17.482Z",
- "forecastCreatedUtc": "2026-12-03 11:17:34",
+ "generatedAt": "2026-12-03T14:31:00.719Z",
+ "forecastCreatedUtc": "2026-12-03 14:17:32",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -239,28 +239,28 @@
   {
    "t": "16:00",
    "utc": "2026-12-03 14:00:00",
-   "src": "f",
-   "temp": 3,
+   "src": "m",
+   "temp": 1.7,
    "precip": 0,
-   "feels": -1.2,
+   "feels": 1.2,
    "cloud": 100,
-   "ws": 5,
-   "wg": 10,
-   "wd": 311,
+   "ws": 1.4,
+   "wg": 4,
+   "wd": 300,
    "cond": "cloudy"
   },
   {
    "t": "17:00",
    "utc": "2026-12-03 15:00:00",
    "src": "f",
-   "temp": 2.7,
+   "temp": 2.5,
    "precip": 0,
-   "feels": -1,
-   "cloud": 17,
+   "feels": -1.2,
+   "cloud": 60,
    "ws": 4,
    "wg": 10,
-   "wd": 316,
-   "cond": "clear"
+   "wd": 313,
+   "cond": "cloudy-with-sunny-intervals"
   },
   {
    "t": "18:00",
@@ -272,7 +272,7 @@
    "cloud": 1,
    "ws": 4,
    "wg": 7,
-   "wd": 321,
+   "wd": 322,
    "cond": "clear"
   },
   {
@@ -285,7 +285,7 @@
    "cloud": 0,
    "ws": 4,
    "wg": 7,
-   "wd": 318,
+   "wd": 322,
    "cond": "clear"
   },
   {
@@ -298,46 +298,46 @@
    "cloud": 0,
    "ws": 3,
    "wg": 7,
-   "wd": 306,
+   "wd": 311,
    "cond": "clear"
   },
   {
    "t": "21:00",
    "utc": "2026-12-03 19:00:00",
    "src": "f",
-   "temp": -0.3,
+   "temp": -0.5,
    "precip": 0,
-   "feels": -3.9,
-   "cloud": 2,
+   "feels": -4.1,
+   "cloud": 0,
    "ws": 3,
    "wg": 6,
-   "wd": 295,
+   "wd": 301,
    "cond": "clear"
   },
   {
    "t": "22:00",
    "utc": "2026-12-03 20:00:00",
    "src": "f",
-   "temp": -0.9,
+   "temp": -0.8,
    "precip": 0,
-   "feels": -4.6,
-   "cloud": 7,
+   "feels": -4.5,
+   "cloud": 2,
    "ws": 3,
    "wg": 5,
-   "wd": 285,
+   "wd": 293,
    "cond": "clear"
   },
   {
    "t": "23:00",
    "utc": "2026-12-03 21:00:00",
    "src": "f",
-   "temp": -1.1,
+   "temp": -1,
    "precip": 0,
-   "feels": -4.8,
-   "cloud": 16,
+   "feels": -4.7,
+   "cloud": 2,
    "ws": 3,
-   "wg": 5,
-   "wd": 289,
+   "wg": 6,
+   "wd": 300,
    "cond": "clear"
   }
  ]
