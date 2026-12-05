@@ -1,8 +1,8 @@
 {
  "date": "2026-12-06",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-05T05:01:13.927Z",
- "forecastCreatedUtc": "2026-12-05 02:17:30",
+ "generatedAt": "2026-12-05T05:31:00.396Z",
+ "forecastCreatedUtc": "2026-12-05 05:17:33",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -32,48 +32,48 @@
    "t": "00:00",
    "utc": "2026-12-05 22:00:00",
    "src": "f",
-   "temp": 0.3,
+   "temp": 0.1,
    "precip": 0,
-   "feels": -2.1,
+   "feels": -2.4,
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 197,
+   "wd": 201,
    "cond": "cloudy"
   },
   {
    "t": "01:00",
    "utc": "2026-12-05 23:00:00",
    "src": "f",
-   "temp": 0.3,
+   "temp": 0.2,
    "precip": 0,
-   "feels": -2.1,
+   "feels": -2.2,
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 201,
-   "cond": "fog"
+   "wd": 204,
+   "cond": "cloudy"
   },
   {
    "t": "02:00",
    "utc": "2026-12-06 00:00:00",
    "src": "f",
-   "temp": 0.4,
+   "temp": 0.2,
    "precip": 0,
-   "feels": -2,
+   "feels": -2.2,
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 206,
+   "wd": 207,
    "cond": "fog"
   },
   {
    "t": "03:00",
    "utc": "2026-12-06 01:00:00",
    "src": "f",
-   "temp": 0.4,
+   "temp": 0.3,
    "precip": 0,
-   "feels": -2,
+   "feels": -2.1,
    "cloud": 100,
    "ws": 2,
    "wg": 4,
@@ -84,13 +84,13 @@
    "t": "04:00",
    "utc": "2026-12-06 02:00:00",
    "src": "f",
-   "temp": 0.6,
+   "temp": 0.5,
    "precip": 0,
-   "feels": -1.8,
+   "feels": -1.9,
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 226,
+   "wd": 222,
    "cond": "fog"
   },
   {
@@ -103,7 +103,7 @@
    "cloud": 100,
    "ws": 2,
    "wg": 5,
-   "wd": 232,
+   "wd": 229,
    "cond": "fog"
   },
   {
@@ -116,31 +116,31 @@
    "cloud": 100,
    "ws": 2,
    "wg": 5,
-   "wd": 230,
+   "wd": 228,
    "cond": "fog"
   },
   {
    "t": "07:00",
    "utc": "2026-12-06 05:00:00",
    "src": "f",
-   "temp": 0.7,
+   "temp": 0.6,
    "precip": 0,
-   "feels": -1.7,
+   "feels": -2.8,
    "cloud": 100,
-   "ws": 2,
+   "ws": 3,
    "wg": 5,
-   "wd": 219,
+   "wd": 223,
    "cond": "fog"
   },
   {
    "t": "08:00",
    "utc": "2026-12-06 06:00:00",
    "src": "f",
-   "temp": 0.8,
+   "temp": 0.7,
    "precip": 0,
-   "feels": -1.5,
+   "feels": -2.7,
    "cloud": 100,
-   "ws": 2,
+   "ws": 3,
    "wg": 5,
    "wd": 216,
    "cond": "fog"
@@ -149,39 +149,39 @@
    "t": "09:00",
    "utc": "2026-12-06 07:00:00",
    "src": "f",
-   "temp": 1,
+   "temp": 0.8,
    "precip": 0,
-   "feels": -2.3,
+   "feels": -2.6,
    "cloud": 100,
    "ws": 3,
-   "wg": 5,
-   "wd": 221,
+   "wg": 6,
+   "wd": 216,
    "cond": "fog"
   },
   {
    "t": "10:00",
    "utc": "2026-12-06 08:00:00",
    "src": "f",
-   "temp": 1.2,
+   "temp": 1,
    "precip": 0,
-   "feels": -2.1,
+   "feels": -2.3,
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 242,
-   "cond": "cloudy"
+   "wd": 237,
+   "cond": "fog"
   },
   {
    "t": "11:00",
    "utc": "2026-12-06 09:00:00",
    "src": "f",
-   "temp": 1.6,
+   "temp": 1.5,
    "precip": 0,
-   "feels": -1.6,
+   "feels": -1.7,
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 251,
+   "wd": 246,
    "cond": "cloudy"
   },
   {
@@ -193,8 +193,8 @@
    "feels": -1.4,
    "cloud": 100,
    "ws": 3,
-   "wg": 6,
-   "wd": 258,
+   "wg": 7,
+   "wd": 260,
    "cond": "cloudy"
   },
   {
@@ -220,7 +220,7 @@
    "cloud": 100,
    "ws": 3,
    "wg": 7,
-   "wd": 267,
+   "wd": 265,
    "cond": "cloudy"
   },
   {
@@ -233,7 +233,7 @@
    "cloud": 100,
    "ws": 3,
    "wg": 7,
-   "wd": 261,
+   "wd": 262,
    "cond": "cloudy"
   },
   {
@@ -246,7 +246,7 @@
    "cloud": 100,
    "ws": 3,
    "wg": 7,
-   "wd": 266,
+   "wd": 267,
    "cond": "cloudy"
   },
   {
@@ -272,7 +272,7 @@
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 267,
+   "wd": 266,
    "cond": "light-rain"
   },
   {
@@ -285,7 +285,7 @@
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 266,
+   "wd": 267,
    "cond": "rain"
   },
   {
@@ -311,7 +311,7 @@
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 307,
+   "wd": 306,
    "cond": "fog"
   },
   {
@@ -331,13 +331,13 @@
    "t": "23:00",
    "utc": "2026-12-06 21:00:00",
    "src": "f",
-   "temp": 1.9,
+   "temp": 1.8,
    "precip": 0,
-   "feels": -1.2,
+   "feels": -1.4,
    "cloud": 99,
    "ws": 3,
    "wg": 5,
-   "wd": 320,
+   "wd": 319,
    "cond": "cloudy"
   }
  ]
