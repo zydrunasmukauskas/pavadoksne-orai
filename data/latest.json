@@ -1,8 +1,8 @@
 {
  "date": "2026-12-06",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-06T17:01:08.450Z",
- "forecastCreatedUtc": "2026-12-06 14:17:33",
+ "generatedAt": "2026-12-06T17:30:56.423Z",
+ "forecastCreatedUtc": "2026-12-06 17:17:35",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -278,28 +278,28 @@
   {
    "t": "19:00",
    "utc": "2026-12-06 17:00:00",
-   "src": "f",
-   "temp": 1.6,
-   "precip": 0.5,
-   "feels": -1.6,
+   "src": "m",
+   "temp": 2.1,
+   "precip": 0,
+   "feels": 0.7,
    "cloud": 100,
-   "ws": 3,
-   "wg": 7,
-   "wd": 274,
-   "cond": "rain"
+   "ws": 1.8,
+   "wg": 5.2,
+   "wd": 287,
+   "cond": "light-rain"
   },
   {
    "t": "20:00",
    "utc": "2026-12-06 18:00:00",
    "src": "f",
-   "temp": 1.8,
-   "precip": 0.3,
-   "feels": -1.4,
+   "temp": 1.9,
+   "precip": 0.4,
+   "feels": -1.2,
    "cloud": 100,
    "ws": 3,
-   "wg": 6,
-   "wd": 287,
-   "cond": "light-rain"
+   "wg": 7,
+   "wd": 285,
+   "cond": "rain"
   },
   {
    "t": "21:00",
@@ -310,34 +310,34 @@
    "feels": -0.9,
    "cloud": 100,
    "ws": 3,
-   "wg": 6,
-   "wd": 316,
+   "wg": 7,
+   "wd": 313,
    "cond": "fog"
   },
   {
    "t": "22:00",
    "utc": "2026-12-06 20:00:00",
    "src": "f",
-   "temp": 2.1,
+   "temp": 2.2,
    "precip": 0,
-   "feels": 0,
+   "feels": 0.1,
    "cloud": 100,
    "ws": 2,
    "wg": 6,
-   "wd": 311,
+   "wd": 313,
    "cond": "cloudy"
   },
   {
    "t": "23:00",
    "utc": "2026-12-06 21:00:00",
    "src": "f",
-   "temp": 2.4,
+   "temp": 2.5,
    "precip": 0,
-   "feels": -0.6,
+   "feels": -0.5,
    "cloud": 100,
    "ws": 3,
-   "wg": 7,
-   "wd": 329,
+   "wg": 6,
+   "wd": 330,
    "cond": "cloudy"
   }
  ]
