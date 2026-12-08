@@ -1,8 +1,8 @@
 {
  "date": "2026-12-09",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-08T05:01:11.709Z",
- "forecastCreatedUtc": "2026-12-08 02:17:35",
+ "generatedAt": "2026-12-08T05:31:01.829Z",
+ "forecastCreatedUtc": "2026-12-08 05:17:36",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -37,17 +37,17 @@
    "feels": -4.7,
    "cloud": 100,
    "ws": 4,
-   "wg": 11,
-   "wd": 317,
+   "wg": 10,
+   "wd": 316,
    "cond": "cloudy"
   },
   {
    "t": "01:00",
    "utc": "2026-12-08 23:00:00",
    "src": "f",
-   "temp": -0.9,
+   "temp": -1,
    "precip": 0,
-   "feels": -4.6,
+   "feels": -4.7,
    "cloud": 100,
    "ws": 3,
    "wg": 7,
@@ -58,52 +58,52 @@
    "t": "02:00",
    "utc": "2026-12-09 00:00:00",
    "src": "f",
-   "temp": -0.5,
-   "precip": 0.1,
-   "feels": -4.1,
-   "cloud": 99,
+   "temp": -0.6,
+   "precip": 0,
+   "feels": -4.2,
+   "cloud": 97,
    "ws": 3,
    "wg": 7,
    "wd": 319,
-   "cond": "light-rain"
+   "cond": "cloudy"
   },
   {
    "t": "03:00",
    "utc": "2026-12-09 01:00:00",
    "src": "f",
-   "temp": -1.4,
+   "temp": -1.5,
    "precip": 0,
-   "feels": -5.2,
+   "feels": -5.3,
    "cloud": 100,
    "ws": 3,
    "wg": 7,
-   "wd": 321,
+   "wd": 320,
    "cond": "cloudy"
   },
   {
    "t": "04:00",
    "utc": "2026-12-09 02:00:00",
    "src": "f",
-   "temp": -1,
+   "temp": -1.1,
    "precip": 0,
-   "feels": -4.7,
-   "cloud": 18,
+   "feels": -4.8,
+   "cloud": 19,
    "ws": 3,
-   "wg": 8,
-   "wd": 327,
+   "wg": 7,
+   "wd": 329,
    "cond": "clear"
   },
   {
    "t": "05:00",
    "utc": "2026-12-09 03:00:00",
    "src": "f",
-   "temp": -1,
+   "temp": -1.1,
    "precip": 0,
-   "feels": -5.5,
+   "feels": -5.7,
    "cloud": 100,
    "ws": 4,
    "wg": 8,
-   "wd": 332,
+   "wd": 331,
    "cond": "cloudy"
   },
   {
@@ -124,13 +124,13 @@
    "utc": "2026-12-09 05:00:00",
    "src": "f",
    "temp": -0.8,
-   "precip": 0.1,
+   "precip": 0,
    "feels": -5.3,
    "cloud": 100,
    "ws": 4,
-   "wg": 9,
-   "wd": 330,
-   "cond": "light-snow"
+   "wg": 8,
+   "wd": 327,
+   "cond": "cloudy"
   },
   {
    "t": "08:00",
@@ -139,7 +139,7 @@
    "temp": -1,
    "precip": 0,
    "feels": -5.5,
-   "cloud": 100,
+   "cloud": 94,
    "ws": 4,
    "wg": 9,
    "wd": 330,
@@ -149,14 +149,14 @@
    "t": "09:00",
    "utc": "2026-12-09 07:00:00",
    "src": "f",
-   "temp": -1.2,
+   "temp": -1.4,
    "precip": 0,
-   "feels": -5.8,
-   "cloud": 92,
+   "feels": -6,
+   "cloud": 44,
    "ws": 4,
    "wg": 8,
    "wd": 324,
-   "cond": "cloudy"
+   "cond": "partly-cloudy"
   },
   {
    "t": "10:00",
@@ -168,20 +168,20 @@
    "cloud": 100,
    "ws": 4,
    "wg": 8,
-   "wd": 327,
+   "wd": 328,
    "cond": "cloudy"
   },
   {
    "t": "11:00",
    "utc": "2026-12-09 09:00:00",
    "src": "f",
-   "temp": -0.5,
+   "temp": -0.6,
    "precip": 0,
-   "feels": -4.9,
+   "feels": -5,
    "cloud": 100,
    "ws": 4,
    "wg": 8,
-   "wd": 328,
+   "wd": 329,
    "cond": "cloudy"
   },
   {
@@ -191,7 +191,7 @@
    "temp": -0.1,
    "precip": 0,
    "feels": -4.4,
-   "cloud": 96,
+   "cloud": 95,
    "ws": 4,
    "wg": 8,
    "wd": 329,
@@ -204,7 +204,7 @@
    "temp": 0,
    "precip": 0,
    "feels": -4.3,
-   "cloud": 93,
+   "cloud": 88,
    "ws": 4,
    "wg": 8,
    "wd": 327,
@@ -217,10 +217,10 @@
    "temp": -0.1,
    "precip": 0,
    "feels": -4.4,
-   "cloud": 91,
+   "cloud": 95,
    "ws": 4,
    "wg": 8,
-   "wd": 328,
+   "wd": 329,
    "cond": "cloudy"
   },
   {
@@ -230,10 +230,10 @@
    "temp": -0.6,
    "precip": 0,
    "feels": -4.2,
-   "cloud": 4,
+   "cloud": 6,
    "ws": 3,
    "wg": 7,
-   "wd": 330,
+   "wd": 331,
    "cond": "clear"
   },
   {
@@ -259,7 +259,7 @@
    "cloud": 100,
    "ws": 3,
    "wg": 5,
-   "wd": 328,
+   "wd": 327,
    "cond": "cloudy"
   },
   {
@@ -271,8 +271,8 @@
    "feels": -5,
    "cloud": 100,
    "ws": 3,
-   "wg": 5,
-   "wd": 318,
+   "wg": 6,
+   "wd": 319,
    "cond": "cloudy"
   },
   {
@@ -295,10 +295,10 @@
    "temp": -1.1,
    "precip": 0,
    "feels": -3.8,
-   "cloud": 97,
+   "cloud": 98,
    "ws": 2,
    "wg": 6,
-   "wd": 339,
+   "wd": 342,
    "cond": "cloudy"
   },
   {
@@ -308,23 +308,23 @@
    "temp": -1.7,
    "precip": 0,
    "feels": -4.5,
-   "cloud": 15,
+   "cloud": 23,
    "ws": 2,
    "wg": 4,
    "wd": 356,
-   "cond": "clear"
+   "cond": "partly-cloudy"
   },
   {
    "t": "22:00",
    "utc": "2026-12-09 20:00:00",
    "src": "f",
-   "temp": -2.3,
+   "temp": -2.2,
    "precip": 0,
-   "feels": -2.3,
-   "cloud": 64,
+   "feels": -2.2,
+   "cloud": 65,
    "ws": 1,
    "wg": 3,
-   "wd": 350,
+   "wd": 348,
    "cond": "cloudy-with-sunny-intervals"
   },
   {
@@ -337,7 +337,7 @@
    "cloud": 72,
    "ws": 1,
    "wg": 2,
-   "wd": 341,
+   "wd": 342,
    "cond": "cloudy-with-sunny-intervals"
   }
  ]
