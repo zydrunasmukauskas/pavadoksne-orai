@@ -1,8 +1,8 @@
 {
  "date": "2026-12-16",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-14T23:01:15.634Z",
- "forecastCreatedUtc": "2026-12-14 20:17:38",
+ "generatedAt": "2026-12-14T23:31:01.286Z",
+ "forecastCreatedUtc": "2026-12-14 23:17:33",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -33,13 +33,13 @@
    "utc": "2026-12-15 22:00:00",
    "src": "f",
    "temp": -1.5,
-   "precip": 0.1,
+   "precip": 0.2,
    "feels": -6.8,
    "cloud": 100,
    "ws": 5,
    "wg": 9,
    "wd": 198,
-   "cond": "light-snow"
+   "cond": "light-rain"
   },
   {
    "t": "01:00",
@@ -51,7 +51,7 @@
    "cloud": 100,
    "ws": 5,
    "wg": 9,
-   "wd": 203,
+   "wd": 204,
    "cond": "snow"
   },
   {
@@ -91,19 +91,19 @@
    "ws": 2,
    "wg": 6,
    "wd": 211,
-   "cond": "light-rain"
+   "cond": "light-sleet"
   },
   {
    "t": "05:00",
    "utc": "2026-12-16 03:00:00",
    "src": "f",
-   "temp": -1.8,
+   "temp": -1.7,
    "precip": 0.1,
-   "feels": -4.6,
+   "feels": -5.6,
    "cloud": 100,
-   "ws": 2,
+   "ws": 3,
    "wg": 5,
-   "wd": 222,
+   "wd": 223,
    "cond": "light-rain"
   },
   {
@@ -116,7 +116,7 @@
    "cloud": 100,
    "ws": 2,
    "wg": 5,
-   "wd": 229,
+   "wd": 231,
    "cond": "fog"
   },
   {
@@ -136,26 +136,26 @@
    "t": "08:00",
    "utc": "2026-12-16 06:00:00",
    "src": "f",
-   "temp": -0.4,
+   "temp": -0.3,
    "precip": 0,
-   "feels": -4,
+   "feels": -2.8,
    "cloud": 100,
-   "ws": 3,
+   "ws": 2,
    "wg": 5,
-   "wd": 244,
+   "wd": 247,
    "cond": "fog"
   },
   {
    "t": "09:00",
    "utc": "2026-12-16 07:00:00",
    "src": "f",
-   "temp": 0.1,
+   "temp": 0.2,
    "precip": 0,
-   "feels": -3.4,
+   "feels": -3.3,
    "cloud": 100,
    "ws": 3,
    "wg": 5,
-   "wd": 248,
+   "wd": 250,
    "cond": "fog"
   },
   {
@@ -175,13 +175,13 @@
    "t": "11:00",
    "utc": "2026-12-16 09:00:00",
    "src": "f",
-   "temp": 1.1,
+   "temp": 1.2,
    "precip": 0,
-   "feels": -1.2,
+   "feels": -2.1,
    "cloud": 100,
-   "ws": 2,
+   "ws": 3,
    "wg": 5,
-   "wd": 261,
+   "wd": 259,
    "cond": "fog"
   },
   {
@@ -193,8 +193,8 @@
    "feels": -0.8,
    "cloud": 100,
    "ws": 2,
-   "wg": 4,
-   "wd": 255,
+   "wg": 5,
+   "wd": 254,
    "cond": "fog"
   },
   {
@@ -206,8 +206,8 @@
    "feels": -0.6,
    "cloud": 100,
    "ws": 2,
-   "wg": 3,
-   "wd": 226,
+   "wg": 4,
+   "wd": 225,
    "cond": "fog"
   },
   {
@@ -220,7 +220,7 @@
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 218,
+   "wd": 217,
    "cond": "fog"
   },
   {
@@ -233,7 +233,7 @@
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 208,
+   "wd": 207,
    "cond": "light-rain"
   },
   {
@@ -241,13 +241,13 @@
    "utc": "2026-12-16 14:00:00",
    "src": "f",
    "temp": 1.5,
-   "precip": 0,
+   "precip": 0.1,
    "feels": -0.7,
    "cloud": 100,
    "ws": 2,
    "wg": 4,
-   "wd": 203,
-   "cond": "fog"
+   "wd": 204,
+   "cond": "light-rain"
   },
   {
    "t": "17:00",
@@ -255,24 +255,24 @@
    "src": "f",
    "temp": 1.6,
    "precip": 0,
-   "feels": -0.6,
+   "feels": -1.6,
    "cloud": 100,
-   "ws": 2,
+   "ws": 3,
    "wg": 5,
-   "wd": 198,
+   "wd": 199,
    "cond": "fog"
   },
   {
    "t": "18:00",
    "utc": "2026-12-16 16:00:00",
    "src": "f",
-   "temp": 1.8,
+   "temp": 1.9,
    "precip": 0,
-   "feels": -1.4,
+   "feels": -1.2,
    "cloud": 100,
    "ws": 3,
    "wg": 5,
-   "wd": 197,
+   "wd": 199,
    "cond": "fog"
   },
   {
@@ -280,25 +280,25 @@
    "utc": "2026-12-16 17:00:00",
    "src": "f",
    "temp": 2.2,
-   "precip": 0,
+   "precip": 0.1,
    "feels": -0.9,
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 202,
-   "cond": "fog"
+   "wd": 203,
+   "cond": "light-rain"
   },
   {
    "t": "20:00",
    "utc": "2026-12-16 18:00:00",
    "src": "f",
    "temp": 2.4,
-   "precip": 0.2,
+   "precip": 0.3,
    "feels": -0.6,
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 210,
+   "wd": 209,
    "cond": "light-rain"
   },
   {
@@ -306,12 +306,12 @@
    "utc": "2026-12-16 19:00:00",
    "src": "f",
    "temp": 2.4,
-   "precip": 0.5,
+   "precip": 0.4,
    "feels": -0.6,
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 217,
+   "wd": 216,
    "cond": "rain"
   },
   {
@@ -337,7 +337,7 @@
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 221,
+   "wd": 220,
    "cond": "light-rain"
   }
  ]
