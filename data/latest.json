@@ -1,8 +1,8 @@
 {
  "date": "2026-12-17",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-17T12:01:11.283Z",
- "forecastCreatedUtc": "2026-12-17 08:17:33",
+ "generatedAt": "2026-12-17T12:31:08.624Z",
+ "forecastCreatedUtc": "2026-12-17 11:17:34",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -213,27 +213,27 @@
   {
    "t": "14:00",
    "utc": "2026-12-17 12:00:00",
-   "src": "f",
-   "temp": 3.4,
+   "src": "m",
+   "temp": 3.2,
    "precip": 0,
-   "feels": -0.1,
+   "feels": 1,
    "cloud": 100,
-   "ws": 4,
-   "wg": 8,
-   "wd": 217,
+   "ws": 2.7,
+   "wg": 6.4,
+   "wd": 188,
    "cond": "cloudy"
   },
   {
    "t": "15:00",
    "utc": "2026-12-17 13:00:00",
    "src": "f",
-   "temp": 3.3,
+   "temp": 3.2,
    "precip": 0,
-   "feels": -0.2,
+   "feels": -0.4,
    "cloud": 100,
    "ws": 4,
    "wg": 8,
-   "wd": 219,
+   "wd": 217,
    "cond": "cloudy"
   },
   {
@@ -246,7 +246,7 @@
    "cloud": 100,
    "ws": 5,
    "wg": 9,
-   "wd": 230,
+   "wd": 228,
    "cond": "cloudy"
   },
   {
@@ -259,16 +259,16 @@
    "cloud": 100,
    "ws": 5,
    "wg": 10,
-   "wd": 229,
+   "wd": 228,
    "cond": "fog"
   },
   {
    "t": "18:00",
    "utc": "2026-12-17 16:00:00",
    "src": "f",
-   "temp": 2.4,
+   "temp": 2.5,
    "precip": 0,
-   "feels": -1.9,
+   "feels": -1.8,
    "cloud": 100,
    "ws": 5,
    "wg": 10,
@@ -279,13 +279,13 @@
    "t": "19:00",
    "utc": "2026-12-17 17:00:00",
    "src": "f",
-   "temp": 2.2,
+   "temp": 2.3,
    "precip": 0,
-   "feels": -2.2,
+   "feels": -2.1,
    "cloud": 100,
    "ws": 5,
    "wg": 10,
-   "wd": 229,
+   "wd": 230,
    "cond": "cloudy"
   },
   {
@@ -298,20 +298,20 @@
    "cloud": 100,
    "ws": 4,
    "wg": 9,
-   "wd": 228,
+   "wd": 227,
    "cond": "cloudy"
   },
   {
    "t": "21:00",
    "utc": "2026-12-17 19:00:00",
    "src": "f",
-   "temp": 1.8,
+   "temp": 1.9,
    "precip": 0,
-   "feels": -2.1,
+   "feels": -2,
    "cloud": 100,
    "ws": 4,
-   "wg": 9,
-   "wd": 225,
+   "wg": 8,
+   "wd": 222,
    "cond": "fog"
   },
   {
@@ -324,7 +324,7 @@
    "cloud": 100,
    "ws": 4,
    "wg": 8,
-   "wd": 214,
+   "wd": 216,
    "cond": "fog"
   },
   {
@@ -333,11 +333,11 @@
    "src": "f",
    "temp": 1.5,
    "precip": 0,
-   "feels": -3.1,
+   "feels": -2.5,
    "cloud": 100,
-   "ws": 5,
+   "ws": 4,
    "wg": 9,
-   "wd": 223,
+   "wd": 224,
    "cond": "cloudy"
   }
  ]
