@@ -1,8 +1,8 @@
 {
  "date": "2026-12-20",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-20T14:20:20.888Z",
- "forecastCreatedUtc": "2026-12-20 11:17:37",
+ "generatedAt": "2026-12-20T14:31:24.826Z",
+ "forecastCreatedUtc": "2026-12-20 14:17:35",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -253,79 +253,79 @@
    "t": "17:00",
    "utc": "2026-12-20 15:00:00",
    "src": "f",
-   "temp": 0.8,
+   "temp": 2.3,
    "precip": 0,
-   "feels": -2.6,
-   "cloud": 41,
+   "feels": -0.8,
+   "cloud": 71,
    "ws": 3,
    "wg": 5,
-   "wd": 150,
-   "cond": "partly-cloudy"
+   "wd": 148,
+   "cond": "cloudy-with-sunny-intervals"
   },
   {
    "t": "18:00",
    "utc": "2026-12-20 16:00:00",
    "src": "f",
-   "temp": 0.4,
+   "temp": 0.9,
    "precip": 0,
-   "feels": -3,
-   "cloud": 62,
+   "feels": -2.4,
+   "cloud": 35,
    "ws": 3,
    "wg": 5,
-   "wd": 152,
-   "cond": "cloudy-with-sunny-intervals"
+   "wd": 153,
+   "cond": "partly-cloudy"
   },
   {
    "t": "19:00",
    "utc": "2026-12-20 17:00:00",
    "src": "f",
-   "temp": 0.1,
+   "temp": 0.3,
    "precip": 0,
-   "feels": -3.4,
-   "cloud": 15,
+   "feels": -3.2,
+   "cloud": 3,
    "ws": 3,
    "wg": 5,
-   "wd": 150,
+   "wd": 152,
    "cond": "clear"
   },
   {
    "t": "20:00",
    "utc": "2026-12-20 18:00:00",
    "src": "f",
-   "temp": -0.1,
+   "temp": 0.1,
    "precip": 0,
-   "feels": -3.6,
-   "cloud": 4,
+   "feels": -3.4,
+   "cloud": 48,
    "ws": 3,
-   "wg": 6,
-   "wd": 154,
-   "cond": "clear"
+   "wg": 5,
+   "wd": 151,
+   "cond": "partly-cloudy"
   },
   {
    "t": "21:00",
    "utc": "2026-12-20 19:00:00",
    "src": "f",
-   "temp": -0.3,
+   "temp": -0.1,
    "precip": 0,
-   "feels": -3.9,
-   "cloud": 7,
+   "feels": -3.6,
+   "cloud": 21,
    "ws": 3,
-   "wg": 6,
+   "wg": 5,
    "wd": 152,
-   "cond": "clear"
+   "cond": "partly-cloudy"
   },
   {
    "t": "22:00",
    "utc": "2026-12-20 20:00:00",
    "src": "f",
-   "temp": -0.5,
+   "temp": -0.3,
    "precip": 0,
-   "feels": -4.1,
-   "cloud": 27,
+   "feels": -3.9,
+   "cloud": 6,
    "ws": 3,
-   "wg": 6,
-   "wd": 152,
-   "cond": "partly-cloudy"
+   "wg": 5,
+   "wd": 147,
+   "cond": "clear"
   },
   {
    "t": "23:00",
@@ -334,11 +334,11 @@
    "temp": -0.5,
    "precip": 0,
    "feels": -4.1,
-   "cloud": 67,
+   "cloud": 10,
    "ws": 3,
    "wg": 6,
-   "wd": 144,
-   "cond": "cloudy-with-sunny-intervals"
+   "wd": 142,
+   "cond": "clear"
   }
  ]
 }
