@@ -1,8 +1,8 @@
 {
  "date": "2026-12-22",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-22T14:31:19.514Z",
- "forecastCreatedUtc": "2026-12-22 11:17:33",
+ "generatedAt": "2026-12-22T15:01:19.257Z",
+ "forecastCreatedUtc": "2026-12-22 14:17:36",
  "place": {
   "name": "Pavadokšnė",
   "area": "Suginčių sen., Molėtų r.",
@@ -259,7 +259,7 @@
    "cloud": 100,
    "ws": 3,
    "wg": 5,
-   "wd": 124,
+   "wd": 119,
    "cond": "cloudy"
   },
   {
@@ -267,13 +267,13 @@
    "utc": "2026-12-22 16:00:00",
    "src": "f",
    "temp": 3.1,
-   "precip": 0,
+   "precip": 0.1,
    "feels": 0.2,
    "cloud": 100,
    "ws": 3,
    "wg": 5,
-   "wd": 126,
-   "cond": "cloudy"
+   "wd": 120,
+   "cond": "light-rain"
   },
   {
    "t": "19:00",
@@ -284,60 +284,60 @@
    "feels": 0.1,
    "cloud": 100,
    "ws": 3,
-   "wg": 5,
-   "wd": 126,
+   "wg": 6,
+   "wd": 125,
    "cond": "light-rain"
   },
   {
    "t": "20:00",
    "utc": "2026-12-22 18:00:00",
    "src": "f",
-   "temp": 2.9,
+   "temp": 3,
    "precip": 0.4,
-   "feels": 0,
+   "feels": 0.1,
    "cloud": 100,
    "ws": 3,
-   "wg": 5,
-   "wd": 125,
+   "wg": 6,
+   "wd": 121,
    "cond": "rain"
   },
   {
    "t": "21:00",
    "utc": "2026-12-22 19:00:00",
    "src": "f",
-   "temp": 2.9,
-   "precip": 0.5,
-   "feels": 0,
+   "temp": 3,
+   "precip": 0.3,
+   "feels": 0.1,
    "cloud": 100,
    "ws": 3,
    "wg": 6,
-   "wd": 124,
-   "cond": "rain"
+   "wd": 123,
+   "cond": "light-rain"
   },
   {
    "t": "22:00",
    "utc": "2026-12-22 20:00:00",
    "src": "f",
-   "temp": 3,
-   "precip": 0.4,
-   "feels": 0.1,
+   "temp": 3.1,
+   "precip": 0.3,
+   "feels": 0.2,
    "cloud": 100,
    "ws": 3,
-   "wg": 5,
-   "wd": 122,
-   "cond": "rain"
+   "wg": 6,
+   "wd": 121,
+   "cond": "light-rain"
   },
   {
    "t": "23:00",
    "utc": "2026-12-22 21:00:00",
    "src": "f",
-   "temp": 3.1,
-   "precip": 0.8,
-   "feels": 1.1,
+   "temp": 3.3,
+   "precip": 0.7,
+   "feels": 0.4,
    "cloud": 100,
-   "ws": 2,
+   "ws": 3,
    "wg": 5,
-   "wd": 121,
+   "wd": 125,
    "cond": "rain"
   }
  ]
