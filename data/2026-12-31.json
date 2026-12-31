@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "timezone": "Europe/Vilnius",
- "generatedAt": "2026-12-31T01:01:24.435Z",
+ "generatedAt": "2026-12-31T01:31:13.388Z",
  "forecastCreatedUtc": "2026-12-30 23:17:33",
  "place": {
   "name": "Pavadokšnė",
@@ -70,15 +70,15 @@
   {
    "t": "03:00",
    "utc": "2026-12-31 01:00:00",
-   "src": "f",
-   "temp": 4.6,
-   "precip": 0.6,
-   "feels": 0.8,
+   "src": "m",
+   "temp": 5.2,
+   "precip": 0,
+   "feels": 2.5,
    "cloud": 100,
-   "ws": 5,
-   "wg": 9,
-   "wd": 192,
-   "cond": "rain"
+   "ws": 4,
+   "wg": 8.2,
+   "wd": 178,
+   "cond": "light-rain"
   },
   {
    "t": "04:00",
